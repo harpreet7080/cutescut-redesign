@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cutescut-redesign.vercel.app/sitemap.xml
