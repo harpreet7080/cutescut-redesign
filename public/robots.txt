@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cutscut.com/sitemap.xml
+Sitemap: https://www.cutescut.com/sitemap.xml
